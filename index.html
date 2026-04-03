@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NeuralSearch — AI-Powered Search</title>
+  <meta name="description" content="Experience the future of search with NeuralSearch. Semantic understanding, entity detection, and intelligent results powered by AI." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Animated background -->
+  <div class="bg-orbs">
+    <div class="orb orb1"></div>
+    <div class="orb orb2"></div>
+    <div class="orb orb3"></div>
+  </div>
+  <div class="grid-pattern"></div>
+
+  <div class="app">
+
+    <!-- ── Header ── -->
+    <header>
+      <a href="#" class="logo">
+        <div class="logo-icon">🔮</div>
+        <span class="logo-text">NeuralSearch</span>
+      </a>
+      <div class="header-badge">✦ Semantic AI</div>
+    </header>
+
+    <!-- ── Hero / Search ── -->
+    <section class="hero" id="heroSection">
+      <div class="hero-label">
+        <span class="dot"></span>
+        Powered by Semantic Understanding
+      </div>
+      <h1>
+        <div class="line1">Search Smarter with</div>
+        <div class="line2">Artificial Intelligence</div>
+      </h1>
+      <p>Go beyond keywords. NeuralSearch understands intent, extracts entities, ranks by semantic relevance, and surfaces what you actually need.</p>
+
+      <div class="search-wrap">
+        <div class="search-box" id="searchBox">
+          <span class="search-icon">🔍</span>
+          <input type="text" id="searchInput" placeholder="Ask anything, search anything..." autocomplete="off" />
+          <button class="search-btn" id="searchBtn" onclick="doSearch()">
+            <span>Search</span> ⚡
+          </button>
+        </div>
+        <div class="suggestions-box" id="suggestionsBox"></div>
+      </div>
+
+      <div class="quick-tags" id="quickTags">
+        <span class="tag" onclick="setAndSearch('Artificial Intelligence')">🤖 Artificial Intelligence</span>
+        <span class="tag" onclick="setAndSearch('Machine Learning')">🧠 Machine Learning</span>
+        <span class="tag" onclick="setAndSearch('Quantum Computing')">⚛️ Quantum Computing</span>
+        <span class="tag" onclick="setAndSearch('Space Exploration')">🚀 Space Exploration</span>
+        <span class="tag" onclick="setAndSearch('Climate Change')">🌍 Climate Change</span>
+      </div>
+    </section>
+
+    <!-- ── Results Area ── -->
+    <main class="main" id="mainArea">
+
+      <!-- Stats bar -->
+      <div class="stats-bar" id="statsBar">
+        <div class="stat-item">⚡ <span class="stat-val" id="statTime">--</span> ms response</div>
+        <span class="stat-sep">|</span>
+        <div class="stat-item">📄 <span class="stat-val" id="statCount">--</span> results</div>
+        <span class="stat-sep">|</span>
+        <div class="stat-item">🎯 <span class="stat-val" id="statRelevance">--</span>% avg relevance</div>
+        <span class="stat-sep">|</span>
+        <div class="stat-item">🔮 Semantic mode: <span class="stat-val">ON</span></div>
+      </div>
+
+      <!-- AI intent panel -->
+      <div class="intent-panel" id="intentPanel">
+        <div class="intent-header">🧠 AI Understanding</div>
+        <div class="intent-grid" id="intentGrid"></div>
+      </div>
+
+      <!-- Filter tabs -->
+      <div class="filter-tabs" id="filterTabs">
+        <button class="filter-tab active" onclick="setFilter('all', this)">All</button>
+        <button class="filter-tab" onclick="setFilter('article', this)">📄 Articles</button>
+        <button class="filter-tab" onclick="setFilter('concept', this)">💡 Concepts</button>
+        <button class="filter-tab" onclick="setFilter('person', this)">👤 People</button>
+        <button class="filter-tab" onclick="setFilter('place', this)">📍 Places</button>
+      </div>
+
+      <!-- Loading -->
+      <div class="loading" id="loadingArea">
+        <div class="loader-ring"></div>
+        <div class="loading-steps" id="loadingSteps"></div>
+      </div>
+
+      <!-- AI Generated Summary card -->
+      <div class="knowledge-card" id="knowledgeCard">
+        <div class="kc-topbar">
+          <span class="kc-ai-icon">✦</span>
+          <span class="kc-ai-label">AI Generated Summary</span>
+          <span class="kc-ai-dot"></span>
+          <span class="kc-model-tag">NeuralSearch · v2</span>
+        </div>
+        <div class="kc-body">
+          <div class="kc-header">
+            <span class="kc-icon" id="kcIcon">📚</span>
+            <span class="kc-title" id="kcTitle"></span>
+          </div>
+          <div class="kc-text" id="kcText"></div>
+        </div>
+      </div>
+
+      <!-- Result cards -->
+      <div class="results-grid" id="resultsGrid"></div>
+
+      <!-- Empty state -->
+      <div class="empty-state" id="emptyState">
+        <div class="empty-icon">🔭</div>
+        <div class="empty-text">No results found. Try a different query.</div>
+      </div>
+
+      <!-- Related searches -->
+      <div class="related-section" id="relatedSection">
+        <div class="section-title">🔗 Related Searches</div>
+        <div class="related-grid" id="relatedGrid"></div>
+      </div>
+
+    </main>
+
+    <footer>Built with <span>TRAE</span> • NeuralSearch AI • HackPrix Build Challenge 🚀</footer>
+
+  </div><!-- /.app -->
+
+  <!-- Script -->
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+{
+  "name": "neuralsearch",
+  "version": "1.0.0",
+  "description": "AI-Powered Semantic Search UI — Built with TRAE for HackPrix Build Challenge",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx live-server --port=3000 --open=index.html",
+    "dev": "npx live-server --port=3000 --open=index.html"
+  },
+  "keywords": [
+    "ai",
+    "search",
+    "semantic-search",
+    "trae",
+    "hackprix",
+    "nlp"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}
